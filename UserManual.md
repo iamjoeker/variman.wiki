@@ -1,5 +1,3 @@
-# Variman User's Manual
-
 ## Introduction
 
 Variman is a [RETS](http://www.rets.org/) 1.5, 1.7 and 1.7.2 compliant server.
