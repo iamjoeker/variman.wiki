@@ -1,5 +1,3 @@
-# Migrating from Variman 2.x to Variman 3.x
-
 Variman has undergone a major revision with the 3.x line. It is now RETS 1.5,
 1.7 and 1.7.2 compliant. But, compliancy also involves specific metadata
 implementations, so as part of the process of migrating to Variman 3.x, you will
@@ -26,13 +24,13 @@ will shut itself down after an hour of start-up and signal this in the log files
 
 Activation Steps:
 
-* Install Variman
-* Once installed, visit <http://www.crt.realtors.org/projects/rets/variman/support/activation.php>
-  and enter your Variman Host Name (e.g. demo.crt.realtors.org)
-  and your email address. If you are in doubt about the canonical name, check the
-  Variman log files and it will be displayed there.
-* The Activation Server will send you an activation file with instructions where
-  to place the file.
+1. Install Variman
+1. Once installed, visit <http://www.crt.realtors.org/projects/rets/variman/support/activation.php>
+   and enter your Variman Host Name (e.g. demo.crt.realtors.org)
+   and your email address. If you are in doubt about the canonical name, check the
+   Variman log files and it will be displayed there.
+1. The Activation Server will send you an activation file with instructions where
+   to place the file.
 
 Why are we requiring activation: Variman is still FREE to download and use. The
 support mailing list does not identify how extensively Variman is used, and it
@@ -82,10 +80,9 @@ not in a `RETSID`. So, you may need to remove underscores elsewhere to be compli
 On initial startup, there are some nuances to properly configure Variman 3.1.1
 to recognize your existing metadata. You can do this one of a couple of ways:
 
-* Copy your existing `webapp/WEB-INF/rets-config.xml` file to the `variman/WEB-INF`
-  directory.
-* Manually edit the `rets-config.xml` file to properly reference you metadata directory
-* Use the Admin Tool to update the `rets-config.xml` file.
+* Copy your existing `webapp/WEB-INF/rets-config.xml` file to the `variman/WEB-INF` directory.
+* Manually edit the `rets-config.xml` file to properly reference you metadata directory
+* Use the Admin Tool to update the `rets-config.xml` file.
 
 If you plan to edit metadata using the new editor and you ever change the
 metadata directory, you may get into a case where the tool won't recognize your metadata:
