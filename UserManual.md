@@ -1,13 +1,13 @@
 # Variman User's Manual
 
-## Introduction
+## Introduction
 
 Variman is a [RETS](http://www.rets.org/) 1.5, 1.7 and 1.7.2 compliant server.
 Variman is developed under a BSD-style license at the
 [Center for REALTOR(R) Technology](http://www.realtors.org/crt/). The latest
 version of Variman and its manual may always be found at the [Variman web site](http://www.crt.realtors.org/projects/rets/variman/).
 
-## Installation
+## Installation
 
 There are a number of installation options for Variman. The easiest method is to
 us one of the standalone versions that use an embedded version of
